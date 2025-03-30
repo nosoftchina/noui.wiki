@@ -1,1 +1,1 @@
-使用教程
+🎉Welcome to NOUI WIKI🎉
