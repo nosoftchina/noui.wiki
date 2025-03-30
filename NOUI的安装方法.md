@@ -4,16 +4,16 @@
 > [!NOTE]
 > 此种方法不建议在项目环境中使用，可能出现稳定性问题
 
-1. 在需要引用的HTML和PHP文件`HTML`部分的`<head>`中添加引用CSS CDN，`<body>末尾`添加引用JS CDM。可使用`.min.xxx`缩小版。如下所示：
+1. 在需要引用的HTML和PHP文件`HTML`部分的`<head>`中添加引用CSS CDN，`<body>末尾`添加引用JS CDN。可使用`.min.xxx`缩小版。如下所示：
 ```html
 <!--CDN1-->
-<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/nosoftcn/noui/css/noui.css">
-<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/nosoftcn/noui/js/noui.js"></script>
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/nosoftchina/noui/css/noui.css">
+<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/nosoftchina/noui/js/noui.js"></script>
 ```
 ```html
 <!--CDN2-->
-<link rel="stylesheet" type="text/css" href="https://cdn.jsdmirror.com/gh/nosoftcn/noui/css/noui.css">
-<script type="text/javascript" src="https://cdn.jsdmirror.com/gh/nosoftcn/noui/js/noui.js"></script>
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdmirror.com/gh/nosoftchina/noui/css/noui.css">
+<script type="text/javascript" src="https://cdn.jsdmirror.com/gh/nosoftchina/noui/js/noui.js"></script>
 ```
 ### 方法2：下载并引用
 > [!NOTE]
